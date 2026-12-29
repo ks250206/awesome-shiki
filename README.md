@@ -13,7 +13,8 @@
 
 | プロジェクト | 用途 | できること |
 | --- | --- | --- |
-| [shiki-ext](https://github.com/ks250206/shiki-ext) | 科学計算・材料分析 | 測定の不確かさを考慮した回帰、スペクトルの背景補正、結晶子サイズの推定。[日本語ガイド](https://ks250206.github.io/shiki-ext/) |
+| [shiki-ext](https://github.com/ks250206/shiki-ext) | 科学計算・実験自動化 | 論文用の図を作成し、パラメーター探索や実験装置の制御を自動化する。[日本語ガイド](https://ks250206.github.io/shiki-ext/) |
+| [matlib](https://github.com/ks250206/matlib) | 材料分析・シミュレーション | X線回折や電池の充放電データを解析し、原子の運動や合金の凝固をシミュレーションする。[日本語ガイド](https://ks250206.github.io/matlib/) |
 | [jiku（軸）](https://github.com/ks250206/jiku) | 多次元配列 | 軸名と座標で測定データを切り出し、座標を揃えて比較する |
 | [gazo（画像）](https://github.com/ks250206/gazo) | 画像処理 | 画像の領域を分けて計測し、機械学習用のデータに変換する。[粒子分離デモ](https://ks250206.github.io/gazo/) |
 | [jimu（事務）](https://github.com/ks250206/jimu) | Office 文書 | XLSX の読み取りとセル更新、PPTX のスライド作成、DOCX の報告書生成 |
