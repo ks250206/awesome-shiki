@@ -22,6 +22,7 @@
 | API を定義し、OpenAPI と SDK を生成する | [keiyaku](https://github.com/ks250206/keiyaku) | [予約 API の定義](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/contract.shiki) |
 | リクエストを振り分け、操作権限を確認する | [michi](https://github.com/ks250206/michi)、[sekisho](https://github.com/ks250206/sekisho) | [ルーティングと権限判定](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/main.shiki) |
 | SQLite にデータを保存する | [shazo](https://github.com/ks250206/shazo) | [予約の取得と更新](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/reservations.shiki) |
+| 応答時間を集計し、遅い処理を調べる | [observe](https://ks250206.github.io/shiki-ext/guide/observe/)、[observe_michi](https://github.com/ks250206/shiki-ext/tree/main/observe_michi) | [リクエストと DB 処理の計測](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/telemetry.shiki) |
 | 時間のかかる処理を後で実行する | [tehai](https://github.com/ks250206/tehai) | なし（[注文のサンプル](https://github.com/ks250206/tehai/blob/main/examples/orders/src/main.shiki)） |
 | ブラウザで一連の操作をテストする | [keiko](https://github.com/ks250206/keiko) | [予約申請と再読み込み](https://github.com/ks250206/shiki-examples/blob/main/room-booking/e2e/src/lib.shiki) |
 
@@ -41,6 +42,17 @@
 | keiko | [v0.1.0](https://github.com/ks250206/keiko/tree/v0.1.0) | [`8cbdcff`](https://github.com/ks250206/keiko/commit/8cbdcff2ad9f70e35b05bb6172aa44c53d34fc24) |
 
 sekisho は michi、keiyaku は kensa、iroha は miyabi に依存します。アプリからも直接使う場合は、`shiki.toml` の `rev` に表と同じコミットを指定してください。リビジョンが異なると依存を解決できません。
+
+#### 計測や DB セッションも使う場合
+
+v0.1.0 の後に加わった機能を使うときは、次のコミットを組み合わせてください。会議室予約アプリもこの組み合わせで動いています。表にないライブラリは v0.1.0 のままで使えます。
+
+| ライブラリ | コミット | 加わった機能 |
+| --- | --- | --- |
+| michi | [`eff4eb4`](https://github.com/ks250206/michi/commit/eff4eb4b37a711756fae228e8b8676a62bdd28a6) | 一致したルートの登録パターン（`Context.route`） |
+| sekisho | [`6061644`](https://github.com/ks250206/sekisho/commit/60616442b481e1de6ebf2b973589046d20ee1b68) | SQLite・PostgreSQL に保存するセッション |
+| shazo | [`cf1b228`](https://github.com/ks250206/shazo/commit/cf1b228b30c114cda4504551a7543cdf33f97abf) | PostgreSQL 対応 |
+| observe・observe_michi | [`a050ffb`](https://github.com/ks250206/shiki-ext/commit/a050ffba300b80dd98a1b82948c45833c69b1a3d) | OpenTelemetry Collector への送信、michi 用のミドルウェア |
 
 ## 用途別の標準ライブラリ
 
@@ -70,7 +82,8 @@ sekisho は michi、keiyaku は kensa、iroha は miyabi に依存します。�
 
 | パッケージ | 用途 | できること |
 | --- | --- | --- |
-| [observe](https://ks250206.github.io/shiki-ext/guide/observe/) | ログ・メトリクス・分散トレース | 構造化ログを記録し、メトリクスとトレースを収集する。Prometheus 形式と OTLP JSON に対応 |
+| [observe](https://ks250206.github.io/shiki-ext/guide/observe/) | ログ・メトリクス・分散トレース | 構造化ログを記録し、メトリクスとトレースを収集する。Prometheus 形式で公開し、OpenTelemetry Collector にも送信できる |
+| [observe_michi](https://github.com/ks250206/shiki-ext/tree/main/observe_michi) | michi の計測 | ミドルウェアを1つ登録し、リクエストごとのスパン、応答時間、ステータス別の件数を記録する |
 | [flow](https://ks250206.github.io/shiki-ext/guide/flow/) | ワークフロー | 依存関係に沿って処理を並行実行し、失敗した処理を再試行する。保存した実行状態から再開できる |
 | [state](https://ks250206.github.io/shiki-ext/guide/state/) | 状態遷移 | 階層や並列の状態を定義し、イベント履歴を保存する |
 | [parse](https://ks250206.github.io/shiki-ext/guide/parse/) | 構文解析 | テキストやバイナリの読み取り規則を組み合わせ、入力の誤りを位置付きで報告する |
@@ -97,7 +110,7 @@ sekisho は michi、keiyaku は kensa、iroha は miyabi に依存します。�
 | [iroha（いろは）](https://github.com/ks250206/iroha) | UI コンポーネント | Miyabi 向けに、キーボードで操作できるフォームやダイアログを提供する |
 | [keiko（稽古）](https://github.com/ks250206/keiko) | ブラウザ E2E テスト | Shiki で操作と期待値を記述し、Playwright と Chromium で検証する |
 
-shazo の PostgreSQL 対応と sekisho の DB セッションは、v0.1.0 より後に追加した機能です。使う場合は `main` のコミットを指定してください。tehai にはまだリリースがありません。
+shazo の PostgreSQL 対応と sekisho の DB セッションは、v0.1.0 より後に追加した機能です。[対応するコミット](#計測や-db-セッションも使う場合)を指定してください。tehai にはまだリリースがありません。
 
 ### 科学計算・文書・開発ツール
 
