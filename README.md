@@ -24,6 +24,7 @@
 | SQLite にデータを保存する | [shazo](https://github.com/ks250206/shazo) | [予約の取得と更新](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/reservations.shiki) |
 | 応答時間を集計し、遅い処理を調べる | [observe](https://ks250206.github.io/shiki-ext/guide/observe/)、[observe_michi](https://github.com/ks250206/shiki-ext/tree/main/observe_michi) | [リクエストと DB 処理の計測](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/telemetry.shiki) |
 | 時間のかかる処理を後で実行する | [tehai](https://github.com/ks250206/tehai) | なし（[注文のサンプル](https://github.com/ks250206/tehai/blob/main/examples/orders/src/main.shiki)） |
+| 画像や添付ファイルを S3 互換ストレージに保存する | [kura](https://github.com/ks250206/kura) | なし（[ファイルのサンプル](https://github.com/ks250206/kura/blob/main/examples/files/src/main.shiki)） |
 | ブラウザで一連の操作をテストする | [keiko](https://github.com/ks250206/keiko) | [予約申請と再読み込み](https://github.com/ks250206/shiki-examples/blob/main/room-booking/e2e/src/lib.shiki) |
 
 ### 動作確認済みのバージョン
@@ -95,12 +96,13 @@ sekisho と observe_michi は michi、keiyaku は kensa、iroha は miyabi に�
 | [shazo（写像）](https://github.com/ks250206/shazo) | DB マッピングとマイグレーション | 列定義からレコード、型付きの操作関数、SQLite と PostgreSQL 用の名前付き SQL を生成し、スキーマの変更履歴を管理する |
 | [sekisho（関所）](https://github.com/ks250206/sekisho) | 認証・認可 | michi で OIDC ログイン、Cookie セッション、操作ごとの権限判定を組み合わせる。セッションはメモリまたは DB に保存する |
 | [tehai（手配）](https://github.com/ks250206/tehai) | 永続ジョブキュー | ジョブを SQLite または PostgreSQL に保存し、複数のワーカーで分担する。失敗した処理の再試行と、止まったワーカーからの引き継ぎに対応する |
+| [kura（蔵）](https://github.com/ks250206/kura) | S3 互換ストレージ | ファイルを保存、取得、一覧し、ブラウザから直接送受信するための期限付き URL を作る。検査は MinIO で行い、Amazon S3 の実環境では未検査 |
 | [keiyaku（契約）](https://github.com/ks250206/keiyaku) | API 契約と SDK 生成 | 共通の API 定義から OpenAPI 3.1 と Shiki・TypeScript のクライアントを生成する |
 | [miyabi（雅）](https://github.com/ks250206/miyabi) | リアクティブ Web UI | 状態から画面を組み立て、変更のあった DOM を更新する |
 | [iroha（いろは）](https://github.com/ks250206/iroha) | UI コンポーネント | Miyabi 向けに、キーボードで操作できるフォームやダイアログを提供する |
 | [keiko（稽古）](https://github.com/ks250206/keiko) | ブラウザ E2E テスト | Shiki で操作と期待値を記述し、Playwright と Chromium で検証する |
 
-sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ v0.2.0 で使えます。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) です。
+sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ v0.2.0 で使えます。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) です。kura にはまだリリースがありません。
 
 ### 科学計算・文書・開発ツール
 
