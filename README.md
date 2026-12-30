@@ -32,27 +32,17 @@
 
 | ライブラリ | バージョン | コミット |
 | --- | --- | --- |
-| michi | [v0.1.0](https://github.com/ks250206/michi/tree/v0.1.0) | [`e486c5f`](https://github.com/ks250206/michi/commit/e486c5ff436d980bb92e48219dee25860d781175) |
+| michi | [v0.2.0](https://github.com/ks250206/michi/tree/v0.2.0) | [`2603e85`](https://github.com/ks250206/michi/commit/2603e85f831966fb02feae05d4752df64ad09255) |
 | kensa | [v0.1.0](https://github.com/ks250206/kensa/tree/v0.1.0) | [`2b01c38`](https://github.com/ks250206/kensa/commit/2b01c38ccba37c76d56241f3348d01b8eff2c96a) |
-| shazo | [v0.1.0](https://github.com/ks250206/shazo/tree/v0.1.0) | [`5aa7a9f`](https://github.com/ks250206/shazo/commit/5aa7a9ff7195b63c4ddc37768b5e65dd844f5dbd) |
-| sekisho | [v0.1.0](https://github.com/ks250206/sekisho/tree/v0.1.0) | [`dd86aeb`](https://github.com/ks250206/sekisho/commit/dd86aeb8bea4957fc34693d599d72f63842f99d8) |
+| shazo | v0.1.0 より後 | [`cf1b228`](https://github.com/ks250206/shazo/commit/cf1b228b30c114cda4504551a7543cdf33f97abf) |
+| sekisho | [v0.2.0](https://github.com/ks250206/sekisho/tree/v0.2.0) | [`c1d305e`](https://github.com/ks250206/sekisho/commit/c1d305e2888dff8c22ac76956bdc01d0f92e5679) |
 | keiyaku | [v0.1.0](https://github.com/ks250206/keiyaku/tree/v0.1.0) | [`50769b6`](https://github.com/ks250206/keiyaku/commit/50769b6ba075341ac9113925e15c9a6de2e196e3) |
 | miyabi | [v0.1.0](https://github.com/ks250206/miyabi/tree/v0.1.0) | [`88b226e`](https://github.com/ks250206/miyabi/commit/88b226ea6ea8d9ceaf2e449568a723837907be78) |
 | iroha | [v0.1.0](https://github.com/ks250206/iroha/tree/v0.1.0) | [`f1ab825`](https://github.com/ks250206/iroha/commit/f1ab8254ec675939eedcda2925292ae3f0d7272a) |
 | keiko | [v0.1.0](https://github.com/ks250206/keiko/tree/v0.1.0) | [`8cbdcff`](https://github.com/ks250206/keiko/commit/8cbdcff2ad9f70e35b05bb6172aa44c53d34fc24) |
+| observe・observe_michi | タグなし | [`139d903`](https://github.com/ks250206/shiki-ext/commit/139d903879975ee970a5f82ebf2e3b7859e6b712) |
 
-sekisho は michi、keiyaku は kensa、iroha は miyabi に依存します。アプリからも直接使う場合は、`shiki.toml` の `rev` に表と同じコミットを指定してください。リビジョンが異なると依存を解決できません。
-
-#### 計測や DB セッションも使う場合
-
-v0.1.0 の後に加わった機能を使うときは、次のコミットを組み合わせてください。会議室予約アプリもこの組み合わせで動いています。表にないライブラリは v0.1.0 のままで使えます。
-
-| ライブラリ | コミット | 加わった機能 |
-| --- | --- | --- |
-| michi | [`eff4eb4`](https://github.com/ks250206/michi/commit/eff4eb4b37a711756fae228e8b8676a62bdd28a6) | 一致したルートの登録パターン（`Context.route`） |
-| sekisho | [`6061644`](https://github.com/ks250206/sekisho/commit/60616442b481e1de6ebf2b973589046d20ee1b68) | SQLite・PostgreSQL に保存するセッション |
-| shazo | [`cf1b228`](https://github.com/ks250206/shazo/commit/cf1b228b30c114cda4504551a7543cdf33f97abf) | PostgreSQL 対応 |
-| observe・observe_michi | [`a050ffb`](https://github.com/ks250206/shiki-ext/commit/a050ffba300b80dd98a1b82948c45833c69b1a3d) | OpenTelemetry Collector への送信、michi 用のミドルウェア |
+sekisho と observe_michi は michi、keiyaku は kensa、iroha は miyabi に依存します。アプリからも直接使う場合は、`shiki.toml` の `rev` に表と同じコミットを指定してください。リビジョンが異なると依存を解決できません。
 
 ## 用途別の標準ライブラリ
 
@@ -110,7 +100,7 @@ v0.1.0 の後に加わった機能を使うときは、次のコミットを組�
 | [iroha（いろは）](https://github.com/ks250206/iroha) | UI コンポーネント | Miyabi 向けに、キーボードで操作できるフォームやダイアログを提供する |
 | [keiko（稽古）](https://github.com/ks250206/keiko) | ブラウザ E2E テスト | Shiki で操作と期待値を記述し、Playwright と Chromium で検証する |
 
-shazo の PostgreSQL 対応と sekisho の DB セッションは、v0.1.0 より後に追加した機能です。[対応するコミット](#計測や-db-セッションも使う場合)を指定してください。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) です。
+sekisho の DB セッションは v0.2.0 で使えます。shazo の PostgreSQL 対応は v0.1.0 より後に追加した機能なので、[対応するコミット](#動作確認済みのバージョン)を指定してください。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) です。
 
 ### 科学計算・文書・開発ツール
 
