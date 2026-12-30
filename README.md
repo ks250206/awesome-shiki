@@ -24,6 +24,23 @@
 | SQLite にデータを保存する | [shazo](https://github.com/ks250206/shazo) | [予約の取得と更新](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/reservations.shiki) |
 | ブラウザで一連の操作をテストする | [keiko](https://github.com/ks250206/keiko) | [予約申請と再読み込み](https://github.com/ks250206/shiki-examples/blob/main/room-booking/e2e/src/lib.shiki) |
 
+### 動作確認済みのバージョン
+
+次の組み合わせで、会議室予約アプリの API、画面、ブラウザテストが動くことを Shiki v0.14.1（Linux x86_64）で確認しています。
+
+| ライブラリ | バージョン | コミット |
+| --- | --- | --- |
+| michi | [v0.1.0](https://github.com/ks250206/michi/tree/v0.1.0) | [`e486c5f`](https://github.com/ks250206/michi/commit/e486c5ff436d980bb92e48219dee25860d781175) |
+| kensa | [v0.1.0](https://github.com/ks250206/kensa/tree/v0.1.0) | [`2b01c38`](https://github.com/ks250206/kensa/commit/2b01c38ccba37c76d56241f3348d01b8eff2c96a) |
+| shazo | [v0.1.0](https://github.com/ks250206/shazo/tree/v0.1.0) | [`5aa7a9f`](https://github.com/ks250206/shazo/commit/5aa7a9ff7195b63c4ddc37768b5e65dd844f5dbd) |
+| sekisho | [v0.1.0](https://github.com/ks250206/sekisho/tree/v0.1.0) | [`dd86aeb`](https://github.com/ks250206/sekisho/commit/dd86aeb8bea4957fc34693d599d72f63842f99d8) |
+| keiyaku | [v0.1.0](https://github.com/ks250206/keiyaku/tree/v0.1.0) | [`50769b6`](https://github.com/ks250206/keiyaku/commit/50769b6ba075341ac9113925e15c9a6de2e196e3) |
+| miyabi | [v0.1.0](https://github.com/ks250206/miyabi/tree/v0.1.0) | [`88b226e`](https://github.com/ks250206/miyabi/commit/88b226ea6ea8d9ceaf2e449568a723837907be78) |
+| iroha | [v0.1.0](https://github.com/ks250206/iroha/tree/v0.1.0) | [`f1ab825`](https://github.com/ks250206/iroha/commit/f1ab8254ec675939eedcda2925292ae3f0d7272a) |
+| keiko | [v0.1.0](https://github.com/ks250206/keiko/tree/v0.1.0) | [`8cbdcff`](https://github.com/ks250206/keiko/commit/8cbdcff2ad9f70e35b05bb6172aa44c53d34fc24) |
+
+sekisho は michi、keiyaku は kensa、iroha は miyabi に依存します。アプリからも直接使う場合は、`shiki.toml` の `rev` に表と同じコミットを指定してください。リビジョンが異なると依存を解決できません。
+
 ## 用途別の標準ライブラリ
 
 標準モジュールは `import std.http` のように読み込みます。各リンクから API と使用例を確認できます。[標準ライブラリ全体を検索する](https://ks250206.github.io/shiki-lang/reference/std/)
