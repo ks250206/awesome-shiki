@@ -102,7 +102,7 @@ sekisho と observe_michi は michi、keiyaku は kensa、iroha は miyabi に�
 | [iroha（いろは）](https://github.com/ks250206/iroha) | UI コンポーネント | Miyabi 向けに、キーボードで操作できるフォームやダイアログを提供する |
 | [keiko（稽古）](https://github.com/ks250206/keiko) | ブラウザ E2E テスト | Shiki で操作と期待値を記述し、Playwright と Chromium で検証する |
 
-sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ v0.2.0 で使えます。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) です。kura にはまだリリースがありません。
+sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ v0.2.0 で使えます。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) 、kura の最新版は [v0.1.0](https://github.com/ks250206/kura/tree/v0.1.0) です。
 
 ### 科学計算・文書・開発ツール
 
