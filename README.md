@@ -22,6 +22,7 @@
 | API を定義し、OpenAPI と SDK を生成する | [keiyaku](https://github.com/ks250206/keiyaku) | [予約 API の定義](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/contract.shiki) |
 | リクエストを振り分け、操作権限を確認する | [michi](https://github.com/ks250206/michi)、[sekisho](https://github.com/ks250206/sekisho) | [ルーティングと権限判定](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/main.shiki) |
 | SQLite にデータを保存する | [shazo](https://github.com/ks250206/shazo) | [予約の取得と更新](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/reservations.shiki) |
+| 時間のかかる処理を後で実行する | [tehai](https://github.com/ks250206/tehai) | なし（[注文のサンプル](https://github.com/ks250206/tehai/blob/main/examples/orders/src/main.shiki)） |
 | ブラウザで一連の操作をテストする | [keiko](https://github.com/ks250206/keiko) | [予約申請と再読み込み](https://github.com/ks250206/shiki-examples/blob/main/room-booking/e2e/src/lib.shiki) |
 
 ### 動作確認済みのバージョン
@@ -88,12 +89,15 @@ sekisho は michi、keiyaku は kensa、iroha は miyabi に依存します。�
 | --- | --- | --- |
 | [michi（道）](https://github.com/ks250206/michi) | HTTP ルーティング | 同じルート定義で通信なしのテスト、HTTP サーバー、WebSocket を扱う |
 | [kensa（検査）](https://github.com/ks250206/kensa) | 入力検証 | JSON とフォームに同じ規則を適用し、型付きの値または入力欄ごとのエラーを返す |
-| [shazo（写像）](https://github.com/ks250206/shazo) | SQLite マッピングとマイグレーション | 列定義からレコード、型付きの操作関数、名前付き SQL を生成し、スキーマの変更履歴を管理する |
-| [sekisho（関所）](https://github.com/ks250206/sekisho) | 認証・認可 | michi で OIDC ログイン、Cookie セッション、操作ごとの権限判定を組み合わせる |
+| [shazo（写像）](https://github.com/ks250206/shazo) | DB マッピングとマイグレーション | 列定義からレコード、型付きの操作関数、SQLite と PostgreSQL 用の名前付き SQL を生成し、スキーマの変更履歴を管理する |
+| [sekisho（関所）](https://github.com/ks250206/sekisho) | 認証・認可 | michi で OIDC ログイン、Cookie セッション、操作ごとの権限判定を組み合わせる。セッションはメモリまたは DB に保存する |
+| [tehai（手配）](https://github.com/ks250206/tehai) | 永続ジョブキュー | ジョブを SQLite または PostgreSQL に保存し、複数のワーカーで分担する。失敗した処理の再試行と、止まったワーカーからの引き継ぎに対応する |
 | [keiyaku（契約）](https://github.com/ks250206/keiyaku) | API 契約と SDK 生成 | 共通の API 定義から OpenAPI 3.1 と Shiki・TypeScript のクライアントを生成する |
 | [miyabi（雅）](https://github.com/ks250206/miyabi) | リアクティブ Web UI | 状態から画面を組み立て、変更のあった DOM を更新する |
 | [iroha（いろは）](https://github.com/ks250206/iroha) | UI コンポーネント | Miyabi 向けに、キーボードで操作できるフォームやダイアログを提供する |
 | [keiko（稽古）](https://github.com/ks250206/keiko) | ブラウザ E2E テスト | Shiki で操作と期待値を記述し、Playwright と Chromium で検証する |
+
+shazo の PostgreSQL 対応と sekisho の DB セッションは、v0.1.0 より後に追加した機能です。使う場合は `main` のコミットを指定してください。tehai にはまだリリースがありません。
 
 ### 科学計算・文書・開発ツール
 
