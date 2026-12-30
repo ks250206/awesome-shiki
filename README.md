@@ -34,7 +34,7 @@
 | --- | --- | --- |
 | michi | [v0.2.0](https://github.com/ks250206/michi/tree/v0.2.0) | [`2603e85`](https://github.com/ks250206/michi/commit/2603e85f831966fb02feae05d4752df64ad09255) |
 | kensa | [v0.1.0](https://github.com/ks250206/kensa/tree/v0.1.0) | [`2b01c38`](https://github.com/ks250206/kensa/commit/2b01c38ccba37c76d56241f3348d01b8eff2c96a) |
-| shazo | v0.1.0 より後 | [`cf1b228`](https://github.com/ks250206/shazo/commit/cf1b228b30c114cda4504551a7543cdf33f97abf) |
+| shazo | [v0.2.0](https://github.com/ks250206/shazo/tree/v0.2.0) | [`054fafa`](https://github.com/ks250206/shazo/commit/054fafabeddf2ee058605e733efaf339f983ddaa) |
 | sekisho | [v0.2.0](https://github.com/ks250206/sekisho/tree/v0.2.0) | [`c1d305e`](https://github.com/ks250206/sekisho/commit/c1d305e2888dff8c22ac76956bdc01d0f92e5679) |
 | keiyaku | [v0.1.0](https://github.com/ks250206/keiyaku/tree/v0.1.0) | [`50769b6`](https://github.com/ks250206/keiyaku/commit/50769b6ba075341ac9113925e15c9a6de2e196e3) |
 | miyabi | [v0.1.0](https://github.com/ks250206/miyabi/tree/v0.1.0) | [`88b226e`](https://github.com/ks250206/miyabi/commit/88b226ea6ea8d9ceaf2e449568a723837907be78) |
@@ -100,7 +100,7 @@ sekisho と observe_michi は michi、keiyaku は kensa、iroha は miyabi に�
 | [iroha（いろは）](https://github.com/ks250206/iroha) | UI コンポーネント | Miyabi 向けに、キーボードで操作できるフォームやダイアログを提供する |
 | [keiko（稽古）](https://github.com/ks250206/keiko) | ブラウザ E2E テスト | Shiki で操作と期待値を記述し、Playwright と Chromium で検証する |
 
-sekisho の DB セッションは v0.2.0 で使えます。shazo の PostgreSQL 対応は v0.1.0 より後に追加した機能なので、[対応するコミット](#動作確認済みのバージョン)を指定してください。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) です。
+sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ v0.2.0 で使えます。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) です。
 
 ### 科学計算・文書・開発ツール
 
