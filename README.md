@@ -13,7 +13,7 @@
 
 ## Web アプリ開発の早見表
 
-[会議室予約アプリ「Hare Rooms」](https://github.com/ks250206/shiki-examples/tree/main/room-booking) は、Shiki で画面と HTTP API を作り、SQLite に予約を保存するサンプルです。Docker Compose で起動し、利用者の申請から管理者の承認までを試せます。計測、お知らせの送信、写真の登録は、[起動時の指定](https://github.com/ks250206/shiki-examples/tree/main/room-booking#readme)で有効になります。
+[会議室予約アプリ「Hare Rooms」](https://github.com/ks250206/shiki-examples/tree/main/room-booking) は、Shiki で画面と HTTP API を作り、SQLite に予約を保存するサンプルです。Docker Compose で起動し、利用者の申請から管理者の承認までを試せます。計測データの送信、お知らせの Webhook とメールでの送信、写真の登録は、[起動時の指定](https://github.com/ks250206/shiki-examples/tree/main/room-booking#readme)で有効になります。
 
 | やりたいこと | 使うもの | 会議室予約アプリの実装 |
 | --- | --- | --- |
@@ -23,9 +23,9 @@
 | リクエストを振り分け、操作権限を確認する | [michi](https://github.com/ks250206/michi)、[sekisho](https://github.com/ks250206/sekisho) | [ルーティングと権限判定](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/main.shiki) |
 | SQLite にデータを保存する | [shazo](https://github.com/ks250206/shazo) | [予約の取得と更新](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/reservations.shiki) |
 | 応答時間を集計し、遅い処理を調べる | [observe](https://ks250206.github.io/shiki-ext/guide/observe/)、[observe_michi](https://github.com/ks250206/shiki-ext/tree/main/observe_michi) | [リクエストと DB 処理の計測](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/telemetry.shiki) |
-| 時間のかかる処理を後で実行する | [tehai](https://github.com/ks250206/tehai) | [承認・却下のお知らせの送信](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/notices.shiki) |
-| アプリ内通知、メール、Webhook でお知らせを送る | [hikyaku](https://github.com/ks250206/hikyaku) | なし（[問い合わせ窓口のサンプル](https://github.com/ks250206/hikyaku/blob/main/examples/desk/src/main.shiki)） |
-| 画像や添付ファイルを S3 互換ストレージに保存する | [kura](https://github.com/ks250206/kura) | [会議室の写真の登録と片付け](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/photos.shiki) |
+| 時間のかかる処理を後で実行する | [tehai](https://github.com/ks250206/tehai) | [使われなくなった写真の片付け](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/photos.shiki) |
+| アプリ内通知、メール、Webhook でお知らせを送る | [hikyaku](https://github.com/ks250206/hikyaku) | [承認・却下のお知らせ](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/notices.shiki) |
+| 画像や添付ファイルを S3 互換ストレージに保存する | [kura](https://github.com/ks250206/kura) | [会議室の写真の登録](https://github.com/ks250206/shiki-examples/blob/main/room-booking/api/src/photos.shiki) |
 | ブラウザで一連の操作をテストする | [keiko](https://github.com/ks250206/keiko) | [予約申請と再読み込み](https://github.com/ks250206/shiki-examples/blob/main/room-booking/e2e/src/lib.shiki) |
 
 ### 動作確認済みのバージョン
@@ -43,10 +43,11 @@
 | iroha | [v0.1.0](https://github.com/ks250206/iroha/tree/v0.1.0) | [`f1ab825`](https://github.com/ks250206/iroha/commit/f1ab8254ec675939eedcda2925292ae3f0d7272a) |
 | keiko | [v0.1.0](https://github.com/ks250206/keiko/tree/v0.1.0) | [`8cbdcff`](https://github.com/ks250206/keiko/commit/8cbdcff2ad9f70e35b05bb6172aa44c53d34fc24) |
 | tehai | [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) | [`62e5581`](https://github.com/ks250206/tehai/commit/62e5581ca8ff4ea906b1b22e1a765ef6aa1ee8a0) |
+| hikyaku | [v0.1.0](https://github.com/ks250206/hikyaku/tree/v0.1.0) | [`e2e2a7d`](https://github.com/ks250206/hikyaku/commit/e2e2a7d35395329c06434f150a773ee18135c1dc) |
 | kura | [v0.1.0](https://github.com/ks250206/kura/tree/v0.1.0) | [`249e9f7`](https://github.com/ks250206/kura/commit/249e9f73a0b99465c7498f601e94ea3f27843c78) |
 | observe・observe_michi | タグなし | [`139d903`](https://github.com/ks250206/shiki-ext/commit/139d903879975ee970a5f82ebf2e3b7859e6b712) |
 
-sekisho と observe_michi は michi、keiyaku は kensa、iroha は miyabi に依存します。アプリからも直接使う場合は、`shiki.toml` の `rev` に表と同じコミットを指定してください。リビジョンが異なると依存を解決できません。
+sekisho と observe_michi は michi、keiyaku は kensa、iroha は miyabi、hikyaku は tehai に依存します。アプリからも直接使う場合は、`shiki.toml` の `rev` に表と同じコミットを指定してください。リビジョンが異なると依存を解決できません。
 
 ## 用途別の標準ライブラリ
 
@@ -106,7 +107,7 @@ sekisho と observe_michi は michi、keiyaku は kensa、iroha は miyabi に�
 | [iroha（いろは）](https://github.com/ks250206/iroha) | UI コンポーネント | Miyabi 向けに、キーボードで操作できるフォームやダイアログを提供する |
 | [keiko（稽古）](https://github.com/ks250206/keiko) | ブラウザ E2E テスト | Shiki で操作と期待値を記述し、Playwright と Chromium で検証する |
 
-sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ v0.2.0 で使えます。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0)、kura の最新版は [v0.1.0](https://github.com/ks250206/kura/tree/v0.1.0) です。
+sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ v0.2.0 で使えます。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0)、hikyaku の最新版は [v0.1.0](https://github.com/ks250206/hikyaku/tree/v0.1.0)、kura の最新版は [v0.1.0](https://github.com/ks250206/kura/tree/v0.1.0) です。
 
 ### 科学計算・文書・開発ツール
 
