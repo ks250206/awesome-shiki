@@ -110,7 +110,7 @@ v0.1.0 の後に加わった機能を使うときは、次のコミットを組�
 | [iroha（いろは）](https://github.com/ks250206/iroha) | UI コンポーネント | Miyabi 向けに、キーボードで操作できるフォームやダイアログを提供する |
 | [keiko（稽古）](https://github.com/ks250206/keiko) | ブラウザ E2E テスト | Shiki で操作と期待値を記述し、Playwright と Chromium で検証する |
 
-shazo の PostgreSQL 対応と sekisho の DB セッションは、v0.1.0 より後に追加した機能です。[対応するコミット](#計測や-db-セッションも使う場合)を指定してください。tehai にはまだリリースがありません。
+shazo の PostgreSQL 対応と sekisho の DB セッションは、v0.1.0 より後に追加した機能です。[対応するコミット](#計測や-db-セッションも使う場合)を指定してください。tehai の最新版は [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) です。
 
 ### 科学計算・文書・開発ツール
 
