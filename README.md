@@ -120,6 +120,7 @@ sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ 
 | [jiku（軸）](https://github.com/ks250206/jiku) | 多次元配列 | 軸名と座標で測定データを切り出し、座標を揃えて比較する |
 | [gazo（画像）](https://github.com/ks250206/gazo) | 画像処理 | 画像の領域を分けて計測し、機械学習用のデータに変換する。[粒子分離デモ](https://ks250206.github.io/gazo/) |
 | [jimu（事務）](https://github.com/ks250206/jimu) | Office 文書 | XLSX の読み取りとセル更新、PPTX のスライド作成、DOCX の報告書生成 |
+| [shiki-pdf](https://github.com/ks250206/shiki-pdf) | PDF 生成 | 日本語の帳票や技術レポートを作る。表の自動改ページ、TrueType フォントの埋め込み、画像、しおり、リンクに対応。[公式ガイド](https://ks250206.github.io/shiki-pdf/) · [サンプル PDF](https://ks250206.github.io/shiki-pdf/report.pdf) |
 | [maku（幕）](https://github.com/ks250206/maku) | ターミナル UI | 状態更新と差分描画を分け、端末なしで操作と表示をテストする |
 | [akashi（証）](https://github.com/ks250206/akashi) | プロパティベーステスト | 期待する性質を満たさない入力を探し、再現しやすい小さな反例に絞る |
 
