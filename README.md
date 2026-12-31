@@ -121,7 +121,7 @@ sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ 
 | [shikigor](https://github.com/ks250206/shikigor) | Igor Pro ファイル入出力 | IBW・ITX の多次元 Wave を読み書きし、PXP・PXT からフォルダ別に Wave や変数を取り出す。[公式ガイド](https://ks250206.github.io/shikigor/) · [ブラウザで IBW ⇄ ITX](https://ks250206.github.io/shikigor/convert/) |
 | [gazo（画像）](https://github.com/ks250206/gazo) | 画像処理 | 画像の領域を分けて計測し、機械学習用のデータに変換する。[粒子分離デモ](https://ks250206.github.io/gazo/) |
 | [jimu（事務）](https://github.com/ks250206/jimu) | Office 文書 | XLSX の読み取りとセル更新、PPTX のスライド作成、DOCX の報告書生成 |
-| [shiki-pdf](https://github.com/ks250206/shiki-pdf) | PDF 生成・編集 | 日本語の帳票を縦書き・ルビ・グラフ付きで作成する。拡張 CLI でページ編集、フォーム入力、文書変換、電子署名にも対応。[公式ガイド](https://ks250206.github.io/shiki-pdf/) · [ブラウザで試す](https://ks250206.github.io/shiki-pdf/play/) · [発電統計 PDF](https://ks250206.github.io/shiki-pdf/atlas.pdf) |
+| [shiki-pdf](https://github.com/ks250206/shiki-pdf) | PDF 生成・編集 | 日本語の帳票を縦書き・ルビ・グラフ付きで作成する。[Pure Shiki](https://ks250206.github.io/shiki-pdf/native/) で既存 PDF の文字・画像抽出、ページ編集、フォーム入力、TTF のサブセット化に対応。電子署名は拡張 CLI を使用。[公式ガイド](https://ks250206.github.io/shiki-pdf/) · [ブラウザで試す](https://ks250206.github.io/shiki-pdf/play/) · [発電統計 PDF](https://ks250206.github.io/shiki-pdf/atlas.pdf) |
 | [maku（幕）](https://github.com/ks250206/maku) | ターミナル UI | 状態更新と差分描画を分け、端末なしで操作と表示をテストする |
 | [akashi（証）](https://github.com/ks250206/akashi) | プロパティベーステスト | 期待する性質を満たさない入力を探し、再現しやすい小さな反例に絞る |
 
