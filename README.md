@@ -128,5 +128,5 @@ sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ 
 
 ## ベンチマーク
 
-- [benchmarks-shiki](https://github.com/ks250206/benchmarks-shiki) — インタープリター、Native AOT、Wasm での実行性能に加え、言語の表現力や形式検証の能力を評価するベンチマーク集。
-- [lang-bench](https://github.com/ks250206/blood-poc/tree/main/projects/lang-bench) — Shiki と Blood を含む 13 言語で同じ処理を実装し、ネイティブと WebAssembly で比較。[測定レポート](https://github.com/ks250206/blood-poc/blob/main/projects/lang-bench/reports/benchmark-report.md)
+- [benchmarks-shiki](https://github.com/ks250206/benchmarks-shiki) — インタープリター、Native AOT、Wasm での実行性能に加え、言語の表現力や形式検証の能力を評価するベンチマーク集。[v0.14.2 測定レポート](https://github.com/ks250206/benchmarks-shiki/blob/main/reports/2026-12-31-v0.14.2-benchmark.md) · [LangArena 比較レポート（v0.14.0–v0.14.2）](https://github.com/ks250206/benchmarks-shiki/blob/main/reports/2026-12-31-v0.14.0-0.14.2-langarena.md)
+- [lang-bench](https://github.com/ks250206/benchmarks-shiki/tree/main/lang-bench) — Shiki と Blood を含む 13 言語で同じ処理を実装し、ネイティブと WebAssembly で比較（benchmarks-shiki に収録）。[測定レポート](https://github.com/ks250206/benchmarks-shiki/blob/main/lang-bench/reports/benchmark-report.md)
