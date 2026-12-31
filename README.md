@@ -114,7 +114,7 @@ sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ 
 | プロジェクト | 用途 | できること |
 | --- | --- | --- |
 | [zairyo（材料）](https://github.com/ks250206/zairyo) | 材料分析・シミュレーション | X線回折や電池の充放電データを解析し、原子の運動や合金の凝固をシミュレーションする。[日本語ガイド](https://ks250206.github.io/zairyo/) |
-| [yoso（要素）](https://github.com/ks250206/yoso) | 有限要素法・連成解析 | 三角形・四面体メッシュで熱伝導、電流密度、弾性変形、応力を考慮したイオン輸送を計算する。[日本語ガイド・ペレット解析例](https://ks250206.github.io/yoso/) |
+| [yoso（要素）](https://github.com/ks250206/yoso) | 汎用有限要素法・連成解析 | 三角形・四面体で非定常伝熱、地下水流、線形弾性、イオン輸送を解く。独自の要素行列も組み立てられる。[日本語ガイド・5つの例題](https://ks250206.github.io/yoso/) |
 | [jiku（軸）](https://github.com/ks250206/jiku) | 多次元配列 | 軸名と座標で測定データを切り出し、座標を揃えて比較する |
 | [gazo（画像）](https://github.com/ks250206/gazo) | 画像処理 | 画像の領域を分けて計測し、機械学習用のデータに変換する。[粒子分離デモ](https://ks250206.github.io/gazo/) |
 | [jimu（事務）](https://github.com/ks250206/jimu) | Office 文書 | XLSX の読み取りとセル更新、PPTX のスライド作成、DOCX の報告書生成 |
