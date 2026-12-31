@@ -113,7 +113,7 @@ sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ 
 
 | プロジェクト | 用途 | できること |
 | --- | --- | --- |
-| [sushiki（数式）](https://github.com/ks250206/sushiki) | 記号計算・証明 | 有理数のまま多項式を展開し、微分・積分や方程式の求解を行う。恒等式の証明と再検査、反例の探索、有限和の帰納法に対応。[ブラウザで試す](https://ks250206.github.io/sushiki/#play) · [日本語ガイド](https://ks250206.github.io/sushiki/) |
+| [sushiki（数式）](https://github.com/ks250206/sushiki) | 記号計算・証明 | [v0.2.0](https://github.com/ks250206/sushiki/releases/tag/v0.2.0) では、定義域を保つ約分、実根の分離、微積分、行列計算に対応。複数の仮定を使った証明や反例を JSON で保存し、再検査できる。[ブラウザで試す](https://ks250206.github.io/sushiki/#play) · [証明ガイド](https://ks250206.github.io/sushiki/#proof) · [日本語ガイド](https://ks250206.github.io/sushiki/) |
 | [zairyo（材料）](https://github.com/ks250206/zairyo) | 材料分析・シミュレーション | X線回折、電池の充放電データ、EIS スペクトル（等価回路フィット・DRT）を解析し、原子の運動や合金の凝固をシミュレーションする。[日本語ガイド](https://ks250206.github.io/zairyo/) |
 | [yoso（要素）](https://github.com/ks250206/yoso) | 汎用有限要素法・連成解析 | 高次要素、適応メッシュ、自動時間刻み、有限変形、大滑り接触に対応。[粉体圧密・多成分輸送・Li 電析と弾塑性破壊の連成例](https://ks250206.github.io/yoso/coupled.html)、[三次元破壊と計算の再開](https://ks250206.github.io/yoso/v1.html)、[EIS 順解析と Zairyo 連携](https://ks250206.github.io/yoso/advanced.html#eis)を収録。[ブラウザで電気・熱解析](https://ks250206.github.io/yoso/bench.html) · [日本語ガイド・35 例](https://ks250206.github.io/yoso/) · [API 検索](https://ks250206.github.io/yoso/api.html) |
 | [kairo（回路）](https://github.com/ks250206/kairo) | 電子回路シミュレーション | SPICE 形式の回路を CLI で読み込み、直流・交流・過渡応答を CSV に出力する。[日本語ガイド](https://ks250206.github.io/kairo/)・[MOSFET・BJT・サブ回路](https://ks250206.github.io/kairo/devices.html)・[半波整流と ngspice の比較](https://ks250206.github.io/kairo/spice.html) |
