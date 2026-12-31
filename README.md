@@ -113,8 +113,8 @@ sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ 
 
 | プロジェクト | 用途 | できること |
 | --- | --- | --- |
-| [zairyo（材料）](https://github.com/ks250206/zairyo) | 材料分析・シミュレーション | X線回折や電池の充放電データを解析し、原子の運動や合金の凝固をシミュレーションする。[日本語ガイド](https://ks250206.github.io/zairyo/) |
-| [yoso（要素）](https://github.com/ks250206/yoso) | 汎用有限要素法・連成解析 | 三角形・四面体で伝熱、地下水流、弾塑性、クリープ、剛体平面との接触を解く。電極反応と熱、応力と輸送の[双方向連成](https://ks250206.github.io/yoso/nonlinear.html)にも対応。[日本語ガイド・8つの例題](https://ks250206.github.io/yoso/) |
+| [zairyo（材料）](https://github.com/ks250206/zairyo) | 材料分析・シミュレーション | X線回折、電池の充放電データ、EIS スペクトル（等価回路フィット・DRT）を解析し、原子の運動や合金の凝固をシミュレーションする。[日本語ガイド](https://ks250206.github.io/zairyo/) |
+| [yoso（要素）](https://github.com/ks250206/yoso) | 汎用有限要素法・連成解析 | 適応メッシュ、高次要素、軸対称解析、有限変形、粉体圧密、摩擦接触、相場法に対応。電気・熱・力学・輸送を連成し、[EIS 順解析の結果を Zairyo で描画](https://ks250206.github.io/yoso/advanced.html#eis)できる。[日本語ガイド・16 例](https://ks250206.github.io/yoso/) |
 | [kairo（回路）](https://github.com/ks250206/kairo) | 電子回路シミュレーション | SPICE 形式の回路を CLI で読み込み、ダイオードを含む回路の直流・交流・過渡応答を CSV に出力する。[日本語ガイド](https://ks250206.github.io/kairo/)・[半波整流と ngspice の比較](https://ks250206.github.io/kairo/spice.html) |
 | [jiku（軸）](https://github.com/ks250206/jiku) | 多次元配列 | 軸名と座標で測定データを切り出し、座標を揃えて比較する |
 | [gazo（画像）](https://github.com/ks250206/gazo) | 画像処理 | 画像の領域を分けて計測し、機械学習用のデータに変換する。[粒子分離デモ](https://ks250206.github.io/gazo/) |
