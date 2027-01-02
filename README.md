@@ -30,22 +30,22 @@
 
 ### 動作確認済みのバージョン
 
-次の組み合わせで、会議室予約アプリの API、画面、ブラウザテストが動くことを Shiki v0.14.1（Linux x86_64）で確認しています。
+次の組み合わせで、会議室予約アプリの API、画面、ブラウザテストが動くことを Shiki v0.15.2（Linux x86_64）で確認しています。
 
 | ライブラリ | バージョン | コミット |
 | --- | --- | --- |
-| michi | [v0.2.0](https://github.com/ks250206/michi/tree/v0.2.0) | [`2603e85`](https://github.com/ks250206/michi/commit/2603e85f831966fb02feae05d4752df64ad09255) |
-| kensa | [v0.1.0](https://github.com/ks250206/kensa/tree/v0.1.0) | [`2b01c38`](https://github.com/ks250206/kensa/commit/2b01c38ccba37c76d56241f3348d01b8eff2c96a) |
-| shazo | [v0.2.0](https://github.com/ks250206/shazo/tree/v0.2.0) | [`054fafa`](https://github.com/ks250206/shazo/commit/054fafabeddf2ee058605e733efaf339f983ddaa) |
-| sekisho | [v0.2.0](https://github.com/ks250206/sekisho/tree/v0.2.0) | [`c1d305e`](https://github.com/ks250206/sekisho/commit/c1d305e2888dff8c22ac76956bdc01d0f92e5679) |
-| keiyaku | [v0.1.0](https://github.com/ks250206/keiyaku/tree/v0.1.0) | [`50769b6`](https://github.com/ks250206/keiyaku/commit/50769b6ba075341ac9113925e15c9a6de2e196e3) |
-| miyabi | [v0.1.0](https://github.com/ks250206/miyabi/tree/v0.1.0) | [`88b226e`](https://github.com/ks250206/miyabi/commit/88b226ea6ea8d9ceaf2e449568a723837907be78) |
-| iroha | [v0.1.0](https://github.com/ks250206/iroha/tree/v0.1.0) | [`f1ab825`](https://github.com/ks250206/iroha/commit/f1ab8254ec675939eedcda2925292ae3f0d7272a) |
-| keiko | [v0.1.0](https://github.com/ks250206/keiko/tree/v0.1.0) | [`8cbdcff`](https://github.com/ks250206/keiko/commit/8cbdcff2ad9f70e35b05bb6172aa44c53d34fc24) |
-| tehai | [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) | [`62e5581`](https://github.com/ks250206/tehai/commit/62e5581ca8ff4ea906b1b22e1a765ef6aa1ee8a0) |
-| hikyaku | [v0.1.0](https://github.com/ks250206/hikyaku/tree/v0.1.0) | [`e2e2a7d`](https://github.com/ks250206/hikyaku/commit/e2e2a7d35395329c06434f150a773ee18135c1dc) |
-| kura | [v0.1.0](https://github.com/ks250206/kura/tree/v0.1.0) | [`249e9f7`](https://github.com/ks250206/kura/commit/249e9f73a0b99465c7498f601e94ea3f27843c78) |
-| observe・observe_michi | タグなし | [`139d903`](https://github.com/ks250206/shiki-ext/commit/139d903879975ee970a5f82ebf2e3b7859e6b712) |
+| michi | [v0.2.0](https://github.com/ks250206/michi/tree/v0.2.0) | [`3e149bb`](https://github.com/ks250206/michi/commit/3e149bba2aa55578ae33d97cef734dc9c9ba1537) |
+| kensa | [v0.1.0](https://github.com/ks250206/kensa/tree/v0.1.0) | [`88fca21`](https://github.com/ks250206/kensa/commit/88fca21072e3f5e7cae73b3e76b84921fc6dabcd) |
+| shazo | [v0.2.0](https://github.com/ks250206/shazo/tree/v0.2.0) | [`36f38d8`](https://github.com/ks250206/shazo/commit/36f38d85d0b0634cd8fa2b896e724dce74cdd762) |
+| sekisho | [v0.2.0](https://github.com/ks250206/sekisho/tree/v0.2.0) | [`1ce5602`](https://github.com/ks250206/sekisho/commit/1ce56025725f35a676218baac9a9ef6c5d631786) |
+| keiyaku | [v0.1.0](https://github.com/ks250206/keiyaku/tree/v0.1.0) | [`c6cb6f6`](https://github.com/ks250206/keiyaku/commit/c6cb6f657767ce37810b421d979604c74ff23aee) |
+| miyabi | [v0.1.0](https://github.com/ks250206/miyabi/tree/v0.1.0) | [`05cdf54`](https://github.com/ks250206/miyabi/commit/05cdf5483d7b373087dc04a4ba213b88171440c4) |
+| iroha | [v0.1.0](https://github.com/ks250206/iroha/tree/v0.1.0) | [`cd321ba`](https://github.com/ks250206/iroha/commit/cd321ba98fd81093f3166b872f351bbdbb956355) |
+| keiko | [v0.1.0](https://github.com/ks250206/keiko/tree/v0.1.0) | [`f5c9b9f`](https://github.com/ks250206/keiko/commit/f5c9b9f5e1c74167be0a05c39f5c88bf5300e6a3) |
+| tehai | [v0.1.0](https://github.com/ks250206/tehai/tree/v0.1.0) | [`ab002e5`](https://github.com/ks250206/tehai/commit/ab002e5539641066f3dbfe5806f7714a58c070f4) |
+| hikyaku | [v0.1.0](https://github.com/ks250206/hikyaku/tree/v0.1.0) | [`03566e0`](https://github.com/ks250206/hikyaku/commit/03566e09b7b4ff44fb8bae261006d466ab3d15e3) |
+| kura | [v0.1.0](https://github.com/ks250206/kura/tree/v0.1.0) | [`e0c12d8`](https://github.com/ks250206/kura/commit/e0c12d864525cc9b82527a42cf9cacf43c049a2a) |
+| observe・observe_michi | タグなし | [`8ea4492`](https://github.com/ks250206/shiki-ext/commit/8ea44925e4ab95fea73411e8a1f31b406c1140dd) |
 
 sekisho と observe_michi は michi、keiyaku は kensa、iroha は miyabi、hikyaku は tehai に依存します。アプリからも直接使う場合は、`shiki.toml` の `rev` に表と同じコミットを指定してください。リビジョンが異なると依存を解決できません。
 
@@ -133,5 +133,5 @@ sekisho の DB セッションと shazo の PostgreSQL 対応は、それぞれ 
 
 ## ベンチマーク
 
-- [benchmarks-shiki](https://github.com/ks250206/benchmarks-shiki) — インタープリター、Native AOT、Wasm での実行性能に加え、言語の表現力や形式検証の能力を評価するベンチマーク集。[結果ダッシュボード（GitHub Pages）](https://ks250206.github.io/benchmarks-shiki/) · [v0.14.3 総合レポート](https://github.com/ks250206/benchmarks-shiki/blob/main/reports/2026-12-31-v0.14.3-benchmark.md)
+- [benchmarks-shiki](https://github.com/ks250206/benchmarks-shiki) — インタープリター、Native AOT、Wasm での実行性能に加え、言語の表現力や形式検証の能力を評価するベンチマーク集。[結果ダッシュボード（GitHub Pages）](https://ks250206.github.io/benchmarks-shiki/) · [v0.15.2 総合レポート](https://github.com/ks250206/benchmarks-shiki/blob/main/reports/2027-01-02-v0.15.2-pr1261-benchmark.md)
 - [lang-bench](https://github.com/ks250206/benchmarks-shiki/tree/main/lang-bench) — Shiki と Blood を含む 13 言語で同じ処理を実装し、ネイティブと WebAssembly で比較（benchmarks-shiki に収録）。[測定レポート](https://github.com/ks250206/benchmarks-shiki/blob/main/lang-bench/reports/benchmark-report.md)
